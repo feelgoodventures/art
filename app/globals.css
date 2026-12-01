@@ -46,6 +46,11 @@ p { margin: 0 0 1.1em; }
 .site-header nav a { text-decoration: none; font-size: 0.9rem; letter-spacing: 0.04em; }
 .site-header nav a:hover { color: var(--accent); }
 
+/* App banner */
+.app-banner { display: flex; justify-content: center; align-items: center; column-gap: 16px; row-gap: 2px; flex-wrap: wrap; padding: 12px 16px; background: var(--ink); color: var(--bg); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; text-align: center; }
+.app-banner-cta { color: #e3a58e; letter-spacing: 0.08em; }
+.app-banner:hover .app-banner-cta { text-decoration: underline; }
+
 /* Hero */
 .hero { padding: 72px 0 96px; }
 .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }

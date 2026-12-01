@@ -21,6 +21,10 @@ export default async function Home() {
 
   return (
     <>
+      <Link href="/app" className="app-banner">
+        <span className="app-banner-text">WallGlamUp App coming soon</span>
+        <span className="app-banner-cta">Learn more →</span>
+      </Link>
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
