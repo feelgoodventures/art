@@ -43,7 +43,7 @@ export default function AppPage() {
           </div>
         </div>
       </section>
-      <Signup heading="Be first to know" text="Join the waitlist and we will let you know the moment the app launches." />
+      <Signup source="app-page" heading="Be first to know" text="Join the waitlist and we will let you know the moment the app launches." />
     </>
   );
 }

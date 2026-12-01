@@ -4,6 +4,7 @@ import ArtCard from "@/components/ArtCard";
 import StyleTiles from "@/components/StyleTiles";
 import PostCard from "@/components/PostCard";
 import Signup from "@/components/Signup";
+import WaitlistForm from "@/components/WaitlistForm";
 import { styles } from "@/lib/styles";
 import { getArtForStyle } from "@/lib/etsy";
 import { posts } from "@/lib/posts";
@@ -21,10 +22,13 @@ export default async function Home() {
 
   return (
     <>
-      <Link href="/app" className="app-banner">
-        <span className="app-banner-text">WallGlamUp App coming soon</span>
-        <span className="app-banner-cta">Learn more →</span>
-      </Link>
+      <section className="app-banner">
+        <p className="app-banner-text">WallGlamUp App coming soon</p>
+        <WaitlistForm source="home-banner" />
+        <Link href="/app" className="app-banner-cta">
+          Learn more →
+        </Link>
+      </section>
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
@@ -95,6 +99,7 @@ export default async function Home() {
       </section>
 
       <Signup
+        source="home-bottom"
         heading="The WallGlamUp app is coming"
         text="Save favorites, get matched with art for your space, and hear about new artists first. Join the waitlist."
       />
