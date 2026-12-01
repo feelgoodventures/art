@@ -29,7 +29,14 @@ export async function POST(req: Request) {
       redirect: "follow",
       cache: "no-store",
     });
-    if (!res.ok) throw new Error(`waitlist ${res.status}`);
+    const text = await res.text();
+    let saved = false;
+    try {
+      saved = JSON.parse(text).ok === true;
+    } catch {
+      /* Google returned an HTML error page */
+    }
+    if (!res.ok || !saved) throw new Error(`waitlist ${res.status}: ${text.slice(0, 200)}`);
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error("[waitlist] save failed:", err);
