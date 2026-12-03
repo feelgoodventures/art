@@ -8,6 +8,7 @@ export default function Header() {
           WallGlam<span>Up</span>
         </Link>
         <nav aria-label="Main">
+          <Link href="/try">Try on Wall</Link>
           <Link href="/art">Shop by Style</Link>
           <Link href="/journal">Journal</Link>
           <Link href="/app">The App</Link>

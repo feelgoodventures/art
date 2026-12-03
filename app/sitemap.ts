@@ -5,7 +5,7 @@ import { posts } from "@/lib/posts";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const fixed = ["", "/art", "/journal", "/app", "/about", "/disclosure", "/privacy"].map((p) => ({
+  const fixed = ["", "/try", "/art", "/journal", "/app", "/about", "/disclosure", "/privacy"].map((p) => ({
     url: `${site.url}${p}`,
     lastModified: now,
   }));
