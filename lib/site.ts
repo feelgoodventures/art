@@ -7,5 +7,7 @@ export const site = {
   tagline: "Wall art worth falling for",
   description:
     "WallGlamUp curates original paintings from Etsy and other marketplaces, galleries and artists, organized by style and room, with styling guides to help you find the perfect piece.",
+  instagram: "https://www.instagram.com/wallglamup/",
+  email: "hello@wallglamup.com",
   url: (process.env.NEXT_PUBLIC_SITE_URL || vercelUrl || "https://wallglamup.com").replace(/\/$/, ""),
 };

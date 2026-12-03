@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { newerPosts } from "./posts-new";
 
 export type Post = {
   slug: string;
@@ -12,7 +13,7 @@ export type Post = {
   body: ReactNode;
 };
 
-export const posts: Post[] = [
+const launchPosts: Post[] = [
   {
     slug: "what-size-art-for-your-wall",
     title: "How to Choose the Right Size Art for Your Wall",
@@ -237,5 +238,8 @@ export const posts: Post[] = [
     ),
   },
 ];
+
+// Newest first, so the Journal and home page lead with the latest posts.
+export const posts: Post[] = [...newerPosts, ...launchPosts];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
