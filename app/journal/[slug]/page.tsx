@@ -83,6 +83,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         </section>
       )}
       <Signup
+        source="journal"
         heading="Get new picks in your inbox"
         text="Fresh art finds and styling ideas, plus early access to the WallGlamUp app."
       />

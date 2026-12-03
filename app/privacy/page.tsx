@@ -11,7 +11,7 @@ export default function Privacy() {
     <section className="article">
       <div className="wrap narrow prose">
         <h1>Privacy policy</h1>
-        <p className="meta">Last updated November 23, 2026</p>
+        <p className="meta">Last updated November 27, 2026</p>
         <p>
           Your privacy matters to us. This policy explains what information WallGlamUp collects when you use this
           website and how we use it.
@@ -29,13 +29,13 @@ export default function Privacy() {
         </ul>
         <h2>Affiliate links and cookies</h2>
         <p>
-          When you click a link to Etsy, our affiliate partners (such as Awin) may set a cookie so that a purchase
+          When you click through to a seller&apos;s shop, our affiliate partners (such as Rakuten) may set a cookie so that a purchase
           can be credited to WallGlamUp. These cookies do not give us access to your personal or payment details.
-          Purchases happen entirely on Etsy and are covered by Etsy&apos;s own privacy policy.
+          Purchases happen entirely on the seller&apos;s site (for example, Etsy) and are covered by that seller&apos;s own privacy policy.
         </p>
-        <h2>Etsy content</h2>
+        <h2>Marketplace content</h2>
         <p>
-          Listing images, titles and prices are provided through the Etsy API and belong to their respective sellers.
+          Listing images, titles and prices are provided by the marketplaces, galleries and artists we work with (including through the Etsy API) and belong to their respective sellers.
         </p>
         <h2>Sharing your information</h2>
         <p>We do not sell your personal information. We share it only with services that help us run the site, such as our email provider and hosting.</p>

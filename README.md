@@ -12,3 +12,7 @@ With no `ETSY_API_KEY`, the site shows sample artwork so it can be previewed.
 - Styles and their search keywords: `lib/styles.ts`
 - Journal posts: `lib/posts.tsx`
 - Look and feel: `app/globals.css`
+
+## Waitlist
+Signup forms post to `/api/waitlist`, which forwards each email server-side to a Google Apps Script web app
+(`WAITLIST_SCRIPT_URL`, set in Vercel) that appends a row to the private "WallGlamUp waitlist" Google Sheet.

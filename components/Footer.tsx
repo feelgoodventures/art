@@ -11,7 +11,7 @@ export default function Footer() {
             WallGlam<span>Up</span>
           </p>
           <p className="muted">
-            Wall art from independent artists, curated by style and room. Every piece is sold by its maker on Etsy.
+            Original paintings curated by style and room, sourced from marketplaces, galleries and artists.
           </p>
         </div>
         <div>
@@ -27,6 +27,7 @@ export default function Footer() {
           <Link href="/journal">Journal</Link>
           <Link href="/app">The App</Link>
           <Link href="/about">About</Link>
+          <Link href="/contact">Contact</Link>
           <Link href="/disclosure">Affiliate disclosure</Link>
           <Link href="/privacy">Privacy policy</Link>
           <a href={site.instagram} target="_blank" rel="noopener noreferrer">
@@ -40,10 +41,10 @@ export default function Footer() {
           certified by Etsy, Inc.
         </p>
         <p>
-          WallGlamUp may earn a commission when you buy through links on this site, at no extra cost to you.{" "}
+          WallGlamUp may earn a commission, including through affiliate networks such as Rakuten, when you buy through links on this site, at no extra cost to you.{" "}
           <Link href="/disclosure">Learn more</Link>.
         </p>
-        <p>© {new Date().getFullYear()} WallGlamUp</p>
+        <p>© 2026 Feelgood Ventures LLC. All rights reserved. Created by Priya Patel.</p>
       </div>
     </footer>
   );
